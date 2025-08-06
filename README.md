@@ -1,2 +1,11 @@
 # Solar-PV-rooftop-solar-impacted-Massachusetts-electricity-consumption-from-the-grid
-Rooftop solar has changed how Massachusetts gets power, cutting grid reliance during the day. This move to clean energy is great, but managing grid stability with lots of solar requires smart solutions.  The impact of rooftop solar on grid electricity use, its implications for Massachusetts' future energy mix, and its effect on grid stability.
+Solar panels on roofs, also known as behind-the-meter (BTM) solar, have really changed how folks in Massachusetts get their electricity from the grid over the last ten years, especially by cutting down how much power they need to buy during the day. This shift is awesome for a greener future, but it also means the folks managing our power grid have to be super smart about making sure everything stays stable. It's like a balancing act!
+
+Here's what we're looking at:
+
+How has rooftop solar changed how much electricity Massachusetts gets from the main power grid?
+
+What does this mean for the state's energy mix down the road?
+
+And how does it affect the stability of our electricity grid?
+
