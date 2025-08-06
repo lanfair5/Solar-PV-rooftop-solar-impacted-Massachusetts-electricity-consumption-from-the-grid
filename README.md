@@ -1,0 +1,2 @@
+# Solar-PV-rooftop-solar-impacted-Massachusetts-electricity-consumption-from-the-grid
+Rooftop solar has changed how Massachusetts gets power, cutting grid reliance during the day. This move to clean energy is great, but managing grid stability with lots of solar requires smart solutions.  The impact of rooftop solar on grid electricity use, its implications for Massachusetts' future energy mix, and its effect on grid stability.
