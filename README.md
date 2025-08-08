@@ -9,3 +9,16 @@ What does this mean for the state's energy mix down the road?
 
 And how does it affect the stability of our electricity grid?
 
+
+SELECT 
+  Year,
+  Month,
+  SUM(CASE WHEN Sector IN ('Residental', 'Commercial') THEN `Solar Energy` ELSE 0 END) AS BTM_Solar_Consumption_Trillion_BT,
+  SUM(`Total Renewable Energy`) AS Total_Renewable_Energy_Trillion_BTU,
+  (SUM(CASE WHEN Sector IN('Residental', 'Commercial') THEN `Solar Energy` ELSE 0 END) * 100.0) /
+ NULLIF(SUM(`Total REnewable Energy`), 0) AS BTM_Solar_Percentage_of_Total_Renewable  
+ FROM `name-project-432619.Dataset_ID.Solar-PV-rooftop-solar-impacted-Massachusetts-electricity-consumption-from-the-grid`
+ WHERE Year BETWEEN 2015 AND 2024
+GROUP BY Year, Month
+ORDER BY Year, Month
+LIMIT 1000
