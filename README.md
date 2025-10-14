@@ -9,6 +9,9 @@ What does this mean for the state's energy mix down the road?
 
 And how does it affect the stability of our electricity grid?
 
+<img width="888" height="445" alt="image" src="https://github.com/user-attachments/assets/69207f17-f504-4ad4-99a9-452aa3c6f3a5" />
 
-<img width="1135" height="472" alt="image" src="https://github.com/user-attachments/assets/5faad7a7-b405-421c-851a-a3fcbf1b2119" />
+##  Results
+The file [`massachusetts_rooftop_solar_analysis.xlsx`](./data/massachusetts_rooftop_solar_analysis.xlsx)
+contains a chart showing the growth of rooftop (behind-the-meter) solar as a share of total renewables in Massachusetts (2015–2024).
 
