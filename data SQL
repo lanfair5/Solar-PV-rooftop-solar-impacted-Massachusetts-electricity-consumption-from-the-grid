@@ -1,1 +1,36 @@
+SELECT
+  Year,
+  Month,
 
+  -- Total rooftop (behind-the-meter) solar energy
+  SUM(CASE 
+        WHEN Sector IN ('Residential', 'Commercial') 
+        THEN `Solar Energy` 
+        ELSE 0 
+      END) AS BTM_Solar_Consumption_Trillion_BTU,
+
+  -- Total renewable energy
+  SUM(`Total Renewable Energy`) AS Total_Renewable_Energy_Trillion_BTU,
+
+  -- Percent of renewables that come from rooftop solar
+  ROUND(
+    (SUM(CASE 
+           WHEN Sector IN ('Residential', 'Commercial') 
+           THEN `Solar Energy` 
+           ELSE 0 
+         END) 
+     / NULLIF(SUM(`Total Renewable Energy`), 0)) * 100, 
+    2
+  ) AS BTM_Solar_Percentage_of_Total_Renewable
+
+FROM
+  `name-project-432619.Dataset_ID.Solar-PV-rooftop-solar-impacted-Massachusetts-electricity-consumption-from-the-grid`
+
+WHERE
+  Year BETWEEN 2015 AND 2024
+
+GROUP BY
+  Year, Month
+
+ORDER BY
+  Year, Month;
